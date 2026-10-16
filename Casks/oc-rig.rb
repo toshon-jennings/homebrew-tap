@@ -1,6 +1,6 @@
 cask "oc-rig" do
-  version "0.2.20"
-  sha256 "d359340b72ec0f213a3a0bbf38317bcb13fc143eb9922735029aa15e01d0cf9b"
+  version "0.2.27"
+  sha256 "9908b9a701d77479b8cdd4466548bc60cf8ea98f3e667bb039c8f82e550b9df2"
 
   url "https://github.com/toshon-jennings/opencode-rig/releases/download/v#{version}/opencode-desktop-mac-arm64.dmg"
   name "OpenCode Rig"
