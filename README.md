@@ -42,7 +42,7 @@ brew upgrade fmk-toolbox oc-rig open-anyway cleanmac github-overview eink
 | Package | Type | Description | Version |
 | ------- | ---- | ----------- | ------- |
 | `fmk-toolbox` | Cask | Lightweight local-first macOS menu bar app for managing daily tools & links | [![FMK ToolBox](https://img.shields.io/github/v/tag/toshon-jennings/forget-me-knot?label=version)](https://github.com/toshon-jennings/forget-me-knot/releases) |
-| `oc-rig` | Cask | Community OpenCode fork with an integrated terminal and persistent usage dashboard | [![OpenCode Rig](https://img.shields.io/github/v/tag/toshon-jennings/opencode-rig?label=version)](https://github.com/toshon-jennings/opencode-rig/releases) |
+| `oc-rig` | Cask | Unofficial OpenCode desktop fork with usage, GitHub and MCP tool panels (Apple Silicon) | [![OpenCode Rig](https://img.shields.io/github/v/tag/toshon-jennings/opencode-rig?label=version)](https://github.com/toshon-jennings/opencode-rig/releases) |
 | `toolbox` | Legacy cask | Compatibility name for older Forget-Me-Knot ToolBox installations | `v0.1.9` |
 | `open-anyway` | Formula | Menu bar app that opens Gatekeeper-blocked macOS apps | [![Open Anyway](https://img.shields.io/github/v/tag/toshon-jennings/open-anyway?label=version)](https://github.com/toshon-jennings/open-anyway/releases) |
 | `cleanmac` | Formula | Lightweight developer cache cleanup utility for macOS | [![Cleanmac](https://img.shields.io/github/v/tag/toshon-jennings/cleanmac?label=version)](https://github.com/toshon-jennings/cleanmac/releases) |
@@ -67,8 +67,8 @@ open "/Applications/Forget-Me-Knot ToolBox.app"
 
 ### oc-rig
 
-Community OpenCode fork with an integrated terminal, workbench, and persistent
-usage dashboard.
+Unofficial OpenCode desktop fork with a usage report, GitHub overview and MCP
+tool inspector. Apple Silicon, macOS 13 or later.
 
 ```sh
 brew install --cask toshon-jennings/tap/oc-rig
